@@ -1,0 +1,63 @@
+BẢNG TIÊU CHÍ ĐÁNH GIÁ ĐỒ ÁN TỐT NGHIỆP CHUYÊN NGÀNH CNPM				
+KÌ 26K1A				
+Nhóm	Tiêu chí	Hướng đề tài	Mục tiêu	Trọng số gợi ý
+Phẩm chất và tư duy	Trung thực, tư duy phản biện, giải quyết vấn đề	Chung cho các nhóm đề tài	• Sản phẩm, báo cáo là kết quả làm việc thật của sinh viên; không sao chép toàn bộ, đạo văn	20%
+			• Trích dẫn nguồn đầy đủ khi dùng code, tài liệu, hình ảnh của người khác	
+			• Khai báo đúng phần có sự hỗ trợ của AI hoặc công cụ tự động	
+			• Báo cáo đúng tiến độ	
+			• Sinh viên lựa chọn được đúng phương pháp và công nghệ để thực hiện yêu cầu của đề tài	
+			• Biết cách tìm lỗi và sửa lỗi khi xảy ra	
+			• Đánh giá được kết quả và những điểm còn thiếu sót của sản phẩm đồ án	
+Hiểu biết chuyên môn	Hiểu bài toán, kiến thức nền tảng, quy trình, nghiệp vụ		• Phát biểu rõ vấn đề cần giải quyết, đối tượng người dùng và mục tiêu của đề tài	25%
+			• Xác định được phạm vi (làm gì, không làm gì) và các ràng buộc	
+			• Giải thích được vì sao bài toán có ý nghĩa và sản phẩm giải quyết nó như thế nào	
+			• Hiểu quy trình nghiệp vụ của lĩnh vực mà hệ thống phục vụ	
+			• Chuyển được nghiệp vụ thành chức năng, luồng xử lý và quy tắc trong hệ thống	
+			• Xử lý đúng các quy tắc nghiệp vụ và tình huống đặc biệt	
+			• Lưu lại sản phẩm trung gian của từng bước (đặc tả yêu cầu, sơ đồ, thiết kế, testcase, ….)	
+Chất lượng sản phẩm	Code, thiết kế, kiểm thử, chạy đúng yêu cầu		• Tuân thủ quy ước định dạng của ngôn ngữ hoặc framework	25%
+			• Kiến trúc phù hợp quy mô bài toán, tách lớp rõ ràng (giao diện, xử lý, dữ liệu, )	
+			• Thiết kế cơ sở dữ liệu, API và giao diện hợp lý, nhất quán	
+			• Có cân nhắc đến bảo mật cơ bản (xác thực, phân quyền, không để lộ khóa API và mật khẩu)	
+Kỹ năng sử dụng công cụ	Kỹ năng dùng AI, Git, tự quản lý tiến độ			15%
+Giao tiếp và thái độ	Thuyết trình, tài liệu, thái độ học tập, tiếp nhận góp ý			15%
+
+
+BẢNG TIÊU CHÍ ĐÁNH GIÁ ĐỒ ÁN TỐT NGHIỆP CHUYÊN NGÀNH CNPM						
+STT	Hướng đề tài	Tiêu chí				
+		"Phẩm chất và tư duy - 
+Trung thực, tư duy phản biện và giải quyết vấn đề
+20%"	"Hiểu biết chuyên môn - 
+Hiểu bài toán, kiến thức nền tảng, nghiệp vụ, quy trình
+25%"	"Chất lượng sản phẩm - 
+Code, thiết kế, kiểm thử, chạy đúng yêu cầu
+25%"	"Kỹ năng sử dụng công cụ - 
+Kỹ năng sử dụng AI, các công cụ lựa chọn, quản lý tiến độ đồ án
+15%"	"Giao tiếp và thái độ - 
+Thuyết trình, trả lời câu hỏi, giao tiếp, thái độ, sự tiếp thu góp ý
+15%"
+1	Lập trình full - stack	• Sản phẩm, báo cáo là kết quả làm việc thật của sinh viên; không sao chép toàn bộ, vi phạm đạo văn	• Phát biểu rõ vấn đề cần giải quyết, đối tượng người dùng và mục tiêu của đề tài	Tổ chức thư mục, module hợp lý; đặt tên biến, hàm rõ nghĩa; tránh lặp code	Dùng AI đúng việc, viết prompt rõ ràng và cải thiện qua nhiều lượt. Kiểm chứng, phản biện kết quả của AI. Giải thích và sửa được phần được AI hỗ trợ. Khai báo minh bạch, bảo vệ dữ liệu nhạy cảm	Bố cục rõ: vấn đề, giải pháp, kết quả, hạn chế và hướng phát triển
+		• Trích dẫn nguồn đầy đủ khi dùng code, tài liệu, hình ảnh của người khác 	• Xác định được phạm vi (làm gì, không làm gì) và các ràng buộc	Có chú thích ở chỗ cần thiết và hệ thống chạy đúng theo nghiệp vụ thiết kế đúng với đặc tả, Demo trơn tru trên môi trường đã chuẩn bị	Có kế hoạch công việc theo tuần hoặc theo mốc, theo dõi được phần đã xong và còn lại	Nói rõ ràng, trình bày mạch lạc về luồng nghiệp vụ của hệ thống, hiểu hệ thống
+		• Khai báo đúng phần có sự hỗ trợ của AI hoặc công cụ tự động	• Giải thích được vì sao bài toán có ý nghĩa và sản phẩm giải quyết nó như thế nào	Tuân thủ quy ước định dạng của ngôn ngữ hoặc framework	Báo cáo tiến độ đúng hạn, nộp sản phẩm đúng hạn	Demo sản phẩm mạch lạc, có kịch bản
+		• Biết cách tìm lỗi và sửa lỗi khi xảy ra	• Hiểu quy trình nghiệp vụ của lĩnh vực mà hệ thống phục vụ	Tách lớp rõ ràng (giao diện, xử lý, dữ liệu)	Biết cách kết hợp các công cụ, công nghệ đã lựa chọn	Trả lời câu hỏi tự tin, trung thực; có khả năng phản biện và giải thích rõ ràng
+		• Đánh giá được kết quả và những điểm còn thiếu sót của sản phẩm đồ án	• Chuyển được nghiệp vụ thành chức năng, luồng xử lý và quy tắc trong hệ thống	Thiết kế cơ sở dữ liệu, API và giao diện hợp lý, nhất quán	Giải thích lý do tại sao lại lựa chọn các công cụ, công nghệ trong đồ án	
+			• Xử lý đúng các quy tắc nghiệp vụ và tình huống đặc biệt	Có cân nhắc đến bảo mật cơ bản (xác thực, phân quyền, không để lộ khóa API và mật khẩu)		
+			• Lưu lại sản phẩm trung gian của từng bước (đặc tả yêu cầu, sơ đồ, thiết kế, ….)	Ghi nhận lỗi đã phát hiện và cách sửa		
+2	Lập trình giao diện	• Sản phẩm, báo cáo là kết quả làm việc thật của sinh viên; không sao chép toàn bộ, vi phạm đạo văn	Hiểu HTML, CSS, JavaScript và framework đã dùng; quản lý trạng thái, routing, gọi API bất đồng bộ; nắm nguyên tắc UX/UI, khả năng truy cập (accessibility)	Giao diện đúng thiết kế, nhất quán, đáp ứng nhiều kích thước màn hình; xử lý các trạng thái tải, lỗi, rỗng, kiểm tra dữ liệu nhập; hiệu năng tải trang tốt; cấu trúc component rõ ràng, tái sử dụng được	Kiểm chứng component và CSS do AI sinh ra; không để giao diện chắp vá nhiều phong cách; dùng Git, công cụ thiết kế (như Figma) và công cụ debug trình duyệt	Bố cục rõ: vấn đề, giải pháp, kết quả, hạn chế và hướng phát triển
+		• Trích dẫn nguồn đầy đủ khi tham khảo mẫu thiết kế, tài liệu, hình ảnh của người khác	Thiết kế được site map và giải thích được site map này	Đi từ wireframe, mockup tới cài đặt; có phân tích yêu cầu giao diện; kiểm tra thủ công trên nhiều thiết bị	Dùng AI đúng việc, viết prompt rõ ràng và cải thiện qua nhiều lượt. Kiểm chứng, phản biện kết quả của AI. Giải thích và sửa được phần được AI hỗ trợ. Khai báo minh bạch, bảo vệ dữ liệu nhạy cảm	Nói rõ ràng, trình bày mạch lạc về quy trình thiết kế giao diện, từ ý tưởng thành thực tiễn của hệ thống, hiểu giao diện mình thiết kế
+		• Khai báo đúng phần có sự hỗ trợ của AI hoặc công cụ tự động	Có quy trình thiết kế đầy đủ từ yêu cầu đến ý tưởng giao diện tĩnh và UI UX		Có kế hoạch công việc theo tuần hoặc theo mốc, theo dõi được phần đã xong và còn lại	Demo sản phẩm mạch lạc, có kịch bản
+		• Sinh viên lựa chọn được đúng phương pháp và công nghệ để thực hiện yêu cầu của đề tài	Giao diện phản ánh đúng quy trình nghiệp vụ: thứ tự thao tác, kiểm tra dữ liệu nhập, thông báo theo ngữ cảnh		Báo cáo tiến độ đúng hạn, nộp sản phẩm đúng hạn	Trả lời câu hỏi tự tin, trung thực; có khả năng phản biện và giải thích rõ ràng
+		• Biết cách tìm lỗi và sửa lỗi khi xảy ra	Thay đổi và tùy chỉnh được giao diện theo yêu cầu		Biết cách kết hợp các công cụ, công nghệ đã lựa chọn	
+		• Đánh giá được kết quả thiết kế và những điểm còn thiếu sót của sản phẩm đồ án			Giải thích lý do tại sao lại lựa chọn các công cụ, công nghệ trong đồ án	
+3	Kiểm thử	Báo cáo lỗi trung thực, không bịa hoặc thổi phồng	Hiểu yêu cầu và nghiệp vụ của hệ thống được kiểm thử	Bảng testcase thiết kế rõ ràng, mô tả rõ các dữ liệu đầu vào kiểm thử, bước kiểm thử và có mức độ ưu tiên của testcase	kiểm chứng test case và script do AI sinh ra, không dùng nguyên bản; dùng công cụ quản lý lỗi và test (Jira, TestRail, Postman...); 	Bố cục rõ: vấn đề, giải pháp, kết quả, hạn chế và hướng phát triển
+		Tư duy phản biện cao, chủ động tìm điểm yếu của hệ thống	nắm các kỹ thuật thiết kế test case (phân vùng tương đương, giá trị biên, bảng quyết định)	kế hoạch kiểm thử và test case đầy đủ, bao phủ yêu cầu, có ma trận truy vết;  b	Biết cách sử dụng thành thạo công cụ kiểm thử tự động	Nói rõ ràng, trình bày mạch lạc về quy trình kiểm thử, từ ý tưởng thành thực tiễn của quá trình kiểm thử, hiểu về hệ thống mình kiểm thử
+		Phân tích được nguyên nhân gốc của lỗi	hiểu các loại kiểm thử (chức năng, hồi quy, hiệu năng, bảo mật cơ bản) và quy trình kiểm thử	báo cáo lỗi rõ ràng (các bước tái hiện, kết quả mong đợi và thực tế, mức độ nghiêm trọng);	Báo cáo tiến độ đúng hạn, nộp sản phẩm đúng hạn	Demo kết quả kiểm thử mạch lạc, rõ ràng, hiểu về hệ thống kiểm thử
+		• Sản phẩm, báo cáo là kết quả làm việc thật của sinh viên; không sao chép toàn bộ, vi phạm đạo văn	Đưa ra được chiến lược kiểm thử, kế hoạch và thực thi kiểm thử	có kiểm thử tự động (Selenium, Cypress, Playwright, JUnit... tùy hệ thống)	Biết cách kết hợp các công cụ, công nghệ đã lựa chọn	Trả lời câu hỏi tự tin, trung thực; có khả năng phản biện và giải thích rõ ràng
+		• Trích dẫn nguồn đầy đủ khi tham khảo, tài liệu, hình ảnh của người khác	Viết được mã kiểm thử tự động (test script)	Báo cáo tổng kết có số liệu rõ ràng với từng tính năng	Giải thích lý do tại sao lại lựa chọn các công cụ, công nghệ trong đồ án	
+		• Khai báo đúng phần có sự hỗ trợ của AI hoặc công cụ tự động	Phát hiện và phân tích được lỗi, ghi nhận lỗi và quản lý lỗi trong kiểm thử			
+		• Sinh viên lựa chọn được đúng phương pháp và công nghệ để thực hiện yêu cầu của đề tài				
+4	Phân tích và thiết kế hệ thống (phân tích nghiệp vụ)	khảo sát và phân tích thực tế, không chép mẫu hoặc để AI viết thay; đặt câu hỏi làm rõ yêu cầu mơ hồ; cân nhắc các phương án giải quyết và nêu lý do chọn	Hiểu về quy trình nghiệp vụ của lĩnh vực khảo sát; nắm kỹ thuật thu thập yêu cầu (phỏng vấn, khảo sát, quan sát) và mô hình hóa (UML); phân biệt yêu cầu chức năng và phi chức năng	đặc tả yêu cầu đầy đủ, nhất quán, không mâu thuẫn; đúng theo yêu cầu của hệ thống	kiểm chứng nội dung phân tích do AI hỗ trợ, sinh viên phải chỉnh theo bối cảnh thực; dùng công cụ vẽ sơ đồ và thiết kế (draw.io, Visio, Figma...); khai báo rõ phần dùng AI	Bố cục rõ: vấn đề, giải pháp, kết quả, hạn chế và hướng phát triển
+		• Sản phẩm, báo cáo là kết quả làm việc thật của sinh viên; không sao chép toàn bộ, vi phạm đạo văn	Thiết kế được giao diện và CSDL, các thành phần của hệ thống khi triển khai	các sơ đồ đúng chuẩn và khớp với nhau; thiết kế dữ liệu và giao diện hợp lý; có nguyên mẫu hoặc wireframe (nếu yêu cầu); có truy vết giữa yêu cầu, thiết kế và kiểm thử	sử dụng thành thạo công cụ trong phân tích và thiết kế	Nói rõ ràng, trình bày mạch lạc về quy trình phân tích và thiết kế, nói rõ được yêu cầu của hệ thống
+		• Trích dẫn nguồn đầy đủ khi dùng tài liệu, hình ảnh của người khác 	Hiểu về vị trí và vai trò của phân tích thiết kế hệ thống, phân tích nghiệp vụ trong quy trình phát triển phần mềm		quản lý tốt các bản vẽ phân tích thiết kế	Demo kết quả kiểm thử mạch lạc, rõ ràng, hiểu về hệ thống mình thiết ké
+		• Khai báo đúng phần có sự hỗ trợ của AI hoặc công cụ tự động	Hiểu về hệ thống mình cần phân tích và thiết kế		Báo cáo tiến độ đúng hạn, nộp sản phẩm đúng hạn	Trả lời câu hỏi tự tin, trung thực; có khả năng phản biện và giải thích rõ ràng
+		• Đánh giá được kết quả và những điểm còn thiếu sót của sản phẩm đồ án				
